@@ -94,7 +94,7 @@ or reader oracle.
 Capture `npm pack --dry-run --json` to a JSON file, then run
 `npm run package:audit -- --manifest pack.json` to inspect the selected files
 and check their public links. No tarball is published by these commands.
-The public documentation is at [Topaz](https://topaz.ooo).
+See the [Topaz 5.21 documentation](https://topaz.ooo/v5.21/en/docs) for the targeted syntax. The grammar is not a claim of Topaz 6.0 compatibility.
 
 ## Changes
 
